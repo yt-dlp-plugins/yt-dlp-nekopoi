@@ -1,0 +1,22 @@
+[project]
+name = "yt-dlp-nekopoi"
+version = "0.1.0"
+description = "Nekopoi extractor plugin for yt-dlp"
+readme = "README.md"
+license="GPL-3.0-or-later"
+authors = [
+    { name = "Asep5K", email = "Asep5K@proton.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "yt-dlp>=2026.12.12",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "yt_dlp_plugins"
+namespace = true
